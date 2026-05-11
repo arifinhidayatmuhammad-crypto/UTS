@@ -35,3 +35,5 @@ An Android application for seminar registration built with Kotlin.
 **Arifin HIDAYAT 24552011362**  
 Informatics Engineering  
 Specialization: Computer Network Security
+
+link youtube: https://youtu.be/lxZIgNKeUxc?feature=shared
